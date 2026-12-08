@@ -1,0 +1,6 @@
+{
+  "name": "ReliefVerse AI",
+  "description": "Agentic Disaster Relief Management Ecosystem: Detect, Analyze, Prioritize, Coordinate, Allocate, Respond, and Monitor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
