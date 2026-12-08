@@ -19,29 +19,28 @@ The platform provides an interactive dashboard to monitor disaster incidents, vi
 - **Rescue Coordination:** Support rescue team and emergency response coordination.
 - **Reports & Analytics:** View disaster-related operational information and analytics.
 - **Human Approval Workflow:** Human-in-the-loop approval for critical operational decisions.
-
-## Screenshots
+## 📸 Project Screenshots
 
 ### Dashboard
-![Dashboard](./dashboard.png.jpeg)
+![Dashboard](./screenshots/dashboard.png.jpeg)
 
-### Disaster Map
-![Disaster Map](./Disaster_Map.png.jpeg)
+### Disaster Management Map
+![Disaster Map](./screenshots/Disaster_Map.png.jpeg)
 
 ### Live Incidents
-![Live Incidents](./Live_Incidents.png.jpeg)
+![Live Incidents](./screenshots/Live_Incidents.png.jpeg)
 
 ### Resource Allocation
-![Resource Allocation](./Resource_Allocation.png.jpeg)
-
-### AI Agents
-![AI Agents](./AI_Agents.png.jpeg)
-
-### AI Copilot
-![AI Copilot](./AI_Copilot.png.jpeg)
+![Resource Allocation](./screenshots/Resource_Allocation.png.jpeg)
 
 ### Reports & Analytics
-![Reports and Analytics](./Reports%26Analytics.png.jpeg)
+![Reports and Analytics](./screenshots/Reports&Analytics.png.jpeg)
+
+### AI Agents
+![AI Agents](./screenshots/AI_Agents.png.jpeg)
+
+### AI Copilot
+![AI Copilot](./screenshots/AI_Copilot.png.jpeg)
 
 ## Technology Stack
 
